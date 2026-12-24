@@ -214,7 +214,7 @@ I co-founded **Vibeesta**, a live student networking platform built with a team.
 
 <br>
 
-**Engineering evidence:** [Architecture, testing boundaries, and verified contributions →](https://github.com/amitvista/engineering-case-studies)
+**Engineering evidence:** [Technical case studies and verified contributions →](https://github.com/amitvista/engineering-case-studies)
 
 </div>
 
@@ -396,7 +396,7 @@ Remote Sensing
 <img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:111111,100:252525&text=ENGINEERING%20CASE%20STUDIES&fontColor=ffffff&fontSize=35" width="95%"/>
 </a>
 
-**Technical architecture · decisions · trade-offs · testing · contributions**
+**Technology · engineering skills · technical contributions**
 
 <table>
 <tr>
@@ -525,6 +525,78 @@ JavaScript · Vite · ApexCharts<br>Time-series analysis · Feature extraction
 [Explore all selected case studies](https://github.com/amitvista/engineering-case-studies)
 
 </div>
+
+---
+
+# 🔬 TECHNOLOGY CASE STUDIES
+
+Each project below highlights the technologies, engineering work and skills I can demonstrate. Private blueprints, source code, internal algorithms and business rules are not included.
+
+### 01 · 🟣 VIBEESTA
+
+**Live cross-platform application**
+
+`Flutter` `Dart` `REST API` `WebSockets` `PostgreSQL` `Redis` `Firebase`
+
+- **Engineering challenge:** Deliver a reliable mobile experience while coordinating asynchronous requests, persistent data and real-time updates.
+- **Technical work:** Developed product engineering experience across mobile interfaces, API integration, real-time features and reusable UI in a team environment.
+- **Skills showcased:** Cross-platform development, asynchronous state management, frontend/backend integration and team delivery.
+- **Evidence:** Live product: https://vibeesta.com. Technology overview is founder-reported; the product source repository was not available for independent review. Individual module ownership and production metrics are not asserted.
+
+### 02 · 🌍 OUTTHERE
+
+**Geospatial and real-time application engineering**
+
+`Flutter` `Dart` `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `WebSockets` `pytest`
+
+- **Engineering challenge:** Design a responsive mobile and web experience involving location-aware data and live interactions.
+- **Technical work:** Worked on cross-platform interfaces, API integration, location-aware UI, realtime networking and reliable state changes; the reviewed repository also contains cache, validation and integration-test components.
+- **Skills showcased:** Mobile/web engineering, Python backend development, real-time networking, geospatial UI, relational data modeling and automated testing.
+- **Evidence:** Implementation, authored commits and test definitions were inspected. Full tests, deployment throughput and measured latency were not independently re-run.
+
+### 03 · 🤖 NORA
+
+**Multimodal AI and asynchronous systems**
+
+`Python` `FastAPI` `React` `TypeScript` `Flutter` `SQLAlchemy` `SQLite/PostgreSQL` `LLM APIs` `WebSockets`
+
+- **Engineering challenge:** Build responsive interactions across text, voice and data while handling asynchronous inference and changing provider availability.
+- **Technical work:** Implemented and studied AI provider integration, retrieval, streaming media, persistence and cross-platform client interactions. Regression tests cover asynchronous behavior and error handling.
+- **Skills showcased:** Applied AI, NLP/retrieval, Python concurrency, media streaming, service integration and technical debugging.
+- **Evidence:** Source-reviewed research prototype. Historical documentation records 176 offline tests passing and a successful web build; results were not rerun for the portfolio. No live performance or security guarantee.
+
+### 04 · 👁️ IBVAP
+
+**Computer vision integration and diagnostics**
+
+`Python` `OpenCV` `React` `TypeScript (team stack)`
+
+- **Engineering challenge:** Integrate video-processing components with a usable development and diagnostic environment.
+- **Technical work:** My verified contributions include runtime integration, application configuration, diagnostic visualization, dependency updates and engineering documentation. Other modules belong to the team.
+- **Skills showcased:** Python integration, computer vision application development, debugging, configuration and Git collaboration.
+- **Evidence:** Authored commits and test/benchmark scripts inspected. No performance, operational deployment or accuracy claims. Sensitive operational details are excluded.
+
+### 05 · ⚡ CONTEXTZERO / PROMPTSHRINK
+
+**AI workbench and frontend/backend integration**
+
+`React` `Vite` `JavaScript` `Tailwind CSS` `Recharts` `Node.js` `Express` `Supabase`
+
+- **Engineering challenge:** Make LLM-related data and measurements understandable while supporting interactive experimentation, history and responsive layouts.
+- **Technical work:** Implemented workbench and telemetry UI, API integration, authenticated history handling, responsive screens and documentation. In collaboration, refactored result metrics to use actual response data rather than fixed showcase values.
+- **Skills showcased:** React component architecture, API contracts, account-aware persistence, technical visualization, evaluation design and version control.
+- **Evidence:** Source and [public contributions](https://github.com/anshikagupta-ship-it/PromptShrink/commit/314c7c5d92da80896ad63e6be4b69a41791dca5d) reviewed. Simulated paths and estimates are not measured benchmarks; no savings or semantic-retention guarantee.
+
+### 06 · ☀️ FLAMESENSE
+
+**Scientific visualization and numerical frontend engineering**
+
+`JavaScript` `HTML/CSS` `Vite` `JSZip` `ApexCharts`
+
+- **Engineering challenge:** Present time-series observations and derived features in an interactive, portable browser workspace.
+- **Technical work:** Built archive intake, structured visualization, numerical analysis, interactive plots and export functions in a modular frontend.
+- **Skills showcased:** Time-series analysis, numerical JavaScript, visualization, client-side processing, feature engineering and UI design.
+- **Evidence:** Source and authored contributions reviewed. Demonstration telemetry is simulated; scientific accuracy and a trained forecasting model are not claimed.
 
 ---
 
