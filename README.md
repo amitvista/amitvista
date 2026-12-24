@@ -40,7 +40,7 @@
 
 B.Tech CSE (AI) | GL Bajaj Institute of Technology & Management
 
-[Explore my engineering case studies](https://github.com/amitvista/engineering-case-studies)
+[Explore my engineering case studies](https://github.com/amitvista/engineering-portfolio)
 
 <br>
 
@@ -142,7 +142,7 @@ Visualization
 
 I co-founded **Vibeesta**, a live student networking platform built with a team. My product engineering experience spans mobile interfaces, API integration, real-time messaging, data-backed experiences and cross-platform delivery.
 
-[Read the technical portfolio →](https://github.com/amitvista/engineering-case-studies)
+[Read the technical portfolio →](https://github.com/amitvista/engineering-portfolio)
 
 <div align="center">
 
@@ -214,7 +214,7 @@ I co-founded **Vibeesta**, a live student networking platform built with a team.
 
 <br>
 
-**Engineering evidence:** [Technical case studies and verified contributions →](https://github.com/amitvista/engineering-case-studies)
+**Engineering evidence:** [Technical case studies and verified contributions →](https://github.com/amitvista/engineering-portfolio)
 
 </div>
 
@@ -392,7 +392,7 @@ Remote Sensing
 
 <div align="center">
 
-<a href="https://github.com/amitvista/engineering-case-studies">
+<a href="https://github.com/amitvista/engineering-portfolio">
 <img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:111111,100:252525&text=ENGINEERING%20CASE%20STUDIES&fontColor=ffffff&fontSize=35" width="95%"/>
 </a>
 
@@ -415,7 +415,7 @@ Flutter · REST APIs · WebSockets<br>PostgreSQL · Redis · Firebase
 
 <br><br>
 
-<a href="https://github.com/amitvista/engineering-case-studies/blob/main/case-studies/vibeesta.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/amitvista/engineering-portfolio/blob/main/case-studies/vibeesta.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <a href="https://vibeesta.com"><img src="https://img.shields.io/badge/LIVE_PRODUCT-000000?style=for-the-badge"/></a>
 
@@ -435,7 +435,7 @@ Flutter · FastAPI · SQLAlchemy<br>Geospatial queries · WebSockets
 
 <br><br>
 
-<a href="https://github.com/amitvista/engineering-case-studies/blob/main/case-studies/outthere.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/amitvista/engineering-portfolio/blob/main/case-studies/outthere.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 
@@ -457,7 +457,7 @@ Python · FastAPI · React · Flutter<br>Hybrid retrieval · Asynchronous audio
 
 <br><br>
 
-<a href="https://github.com/amitvista/engineering-case-studies/blob/main/case-studies/nora.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/amitvista/engineering-portfolio/blob/main/case-studies/nora.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 
@@ -475,7 +475,7 @@ Python · OpenCV<br>Runtime integration · Diagnostic tooling
 
 <br><br>
 
-<a href="https://github.com/amitvista/engineering-case-studies/blob/main/case-studies/ibvap.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/amitvista/engineering-portfolio/blob/main/case-studies/ibvap.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 
@@ -497,7 +497,7 @@ React · Vite · Express · Supabase<br>API integration · Result telemetry
 
 <br><br>
 
-<a href="https://github.com/amitvista/engineering-case-studies/blob/main/case-studies/contextzero.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/amitvista/engineering-portfolio/blob/main/case-studies/contextzero.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 
@@ -515,14 +515,14 @@ JavaScript · Vite · ApexCharts<br>Time-series analysis · Feature extraction
 
 <br><br>
 
-<a href="https://github.com/amitvista/engineering-case-studies/blob/main/case-studies/flamesense.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/amitvista/engineering-portfolio/blob/main/case-studies/flamesense.md"><img src="https://img.shields.io/badge/TECHNICAL_CASE_STUDY-111111?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 
 </tr>
 </table>
 
-[Explore all selected case studies](https://github.com/amitvista/engineering-case-studies)
+[Explore all selected case studies](https://github.com/amitvista/engineering-portfolio)
 
 </div>
 
