@@ -8,6 +8,10 @@
 
 <br><br>
 
+<a href="https://amitvista.vercel.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Amit Vista portfolio"/>
+</a>
+
 <a href="https://vibeesta.com">
 <img src="https://img.shields.io/badge/VIBEESTA-000000?style=for-the-badge"/>
 </a>
@@ -30,7 +34,7 @@
 
 <div align="center">
 
-# 👋 AMIT
+# 👋 Amit Yadav (aka Amit Vista)
 
 ### Student · Builder · Founder · Problem Solver
 
@@ -40,7 +44,7 @@
 
 B.Tech CSE (AI) | GL Bajaj Institute of Technology & Management
 
-[Explore my engineering case studies](https://github.com/amitvista/engineering-portfolio)
+[Personal website](https://amitvista.vercel.app) · [Explore my engineering case studies](https://github.com/amitvista/engineering-portfolio)
 
 <br>
 
